@@ -183,7 +183,7 @@ footer small{display:block;margin-top:36px;opacity:.6}
 
 <footer class="band" id="contato"><div class="wrap">
   <h2>Fim da rota. Gostou de algum projeto?</h2>
-  <p class="lead">Posso apresentar qualquer um deles em detalhe, inclusive os de código privado.</p>
+  <p class="lead">Vamos conversar: escolha um dos canais abaixo.</p>
   <div class="cta" id="cta2"></div>
   <small id="foot"></small>
 </div></footer>
@@ -251,7 +251,7 @@ const cover = p => {
 };
 const links = p => p.links?.length
   ? p.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.rotulo)} ↗</a>`).join('')
-  : p.privado ? '<span class="priv">Código privado · demonstração sob consulta</span>' : '';
+  : p.privado ? '<span class="priv">Código privado</span>' : '';
 const card = p => `<article class="card${p.destaque ? ' star' : ''}" id="${esc(p.id)}">
     <div class="cover">${cover(p)}</div>
     <div class="body">

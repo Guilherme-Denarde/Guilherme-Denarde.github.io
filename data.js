@@ -242,7 +242,6 @@ window.PORTFOLIO = {
       detalhes: "Desenvolvido durante o estágio na CTRL 3D, em Foz do Iguaçu, para divulgar e organizar uma competição de robôs sumô.",
       pontos: ["Desenvolvido em Next.js", "Integrado aos sistemas da empresa"],
       stack: ["Next.js", "React"],
-      privado: true,
       links: []
     },
     {
@@ -256,7 +255,6 @@ window.PORTFOLIO = {
       detalhes: "Plataforma web criada na CTRL 3D para as aulas de robótica: as crianças montam programas encaixando blocos, sem precisar digitar código.",
       pontos: ["Desenvolvida em Next.js", "Pensada para as aulas de robótica"],
       stack: ["Next.js", "React"],
-      privado: true,
       links: []
     },
     {
