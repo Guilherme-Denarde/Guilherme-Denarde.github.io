@@ -24,6 +24,9 @@ window.PORTFOLIO = {
   nome: "Guilherme Narde da Lapa",
   cargo: "Engenheiro de Software · Fullstack · Cloud · Cibersegurança",
   local: "Foz do Iguaçu, PR",
+  foto: "img/eu.jpg",
+  fotoGrande: "img/eu-festival.jpg",
+  fotoLegenda: "No Festival Iguassu Inova · Latinoware 2025, em Foz do Iguaçu.",
   bio: "Projetos que construí entre aplicações web, segurança, cloud, hardware e visão computacional. Campeão de dois CTFs em 2025: OAS Cyber Challenge Paraguay e Semana de Segurança da Itaipu.",
   contato: {
     email: "guilhermenarde70@gmail.com",
