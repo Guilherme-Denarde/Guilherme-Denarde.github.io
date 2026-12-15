@@ -81,6 +81,8 @@ window.PORTFOLIO = {
       destaque: true,
       imagem: "img/vuno/capa.jpg",
       galeria: [
+        { src: "img/vuno/pipeline.jpg", legenda: "Pipeline rodando sobre um scan de exemplo com CVEs reais: remove a duplicata, cruza com o catálogo CISA KEV (3 exploradas na prática) e busca o EPSS de cada CVE antes de calcular o score." },
+        { src: "img/vuno/tarefas.jpg", legenda: "Plano do dia: a Log4Shell (CVE-2021-44228) aparece no topo, com prazo de 24 horas, esforço estimado e ação recomendada." },
         { src: "img/vuno/podio.jpg", legenda: "Equipe VunO com a placa de 3º lugar no 3º Hackathon do Programa Hackers do Bem, SBSeg 2025, Foz do Iguaçu." }
       ],
       resumo: "Transforma uma lista bruta de vulnerabilidades em um plano diário de correção, priorizado por risco real. 3º lugar no hackathon do SBSeg 2025.",
@@ -188,10 +190,40 @@ window.PORTFOLIO = {
         "Lista de pedidos e página de acompanhamento por pedido"
       ],
       stack: ["Python", "Serverless", "Next.js", "TypeScript"],
+      galeria: [
+        { src: "img/coffee/menu.jpg", legenda: "Cardápio com filtro por categoria (quentes, gelados e cold brew) e botão de adicionar ao carrinho." },
+        { src: "img/coffee/login.jpg", legenda: "Login com Google ou e-mail, com perfis de cliente e de barista." }
+      ],
       links: [
         { rotulo: "Ver online", url: "https://coffee-orders-next.vercel.app/login" },
         { rotulo: "Front-end", url: "https://github.com/Guilherme-Denarde/coffee-orders-next" },
         { rotulo: "API", url: "https://github.com/Guilherme-Denarde/coffee-orders-v1" }
+      ]
+    },
+    {
+      id: "garagemthon",
+      titulo: "Garagemthon · Logística solidária",
+      curto: "Garagemthon",
+      ano: "2024",
+      tipo: "Hackathon · Unilever",
+      areas: ["fullstack", "ctf"],
+      resumo: "App que conecta ONGs a voluntários com veículo para levar doações às vítimas das enchentes do Rio Grande do Sul, criado em equipe em um hackathon da Unilever.",
+      detalhes: "Feito durante as enchentes de 2024 no Rio Grande do Sul. As ONGs cadastram pedidos de transporte de doações e os voluntários se registram com seus veículos. O sistema liga cada pedido a um voluntário com o meio de transporte adequado e mostra tudo em um mapa. Desenvolvido em equipe durante o hackathon, com o app publicado e funcionando.",
+      pontos: [
+        "Cadastro de ONGs, pedidos, voluntários e veículos",
+        "Vínculo de voluntários a pedidos conforme o meio de transporte",
+        "Mapa com as rodovias gaúchas bloqueadas, para planejar a rota",
+        "API tipada de ponta a ponta com tRPC e validação com Zod"
+      ],
+      stack: ["Next.js", "TypeScript", "tRPC", "Drizzle", "Tailwind", "Zod"],
+      galeria: [
+        { src: "img/garagemthon/ongs.jpg", legenda: "ONGs cadastradas, como a Cruz Vermelha e a Defesa Civil do RS, que podem abrir pedidos." },
+        { src: "img/garagemthon/novo-pedido.jpg", legenda: "Novo pedido: pontos de coleta e entrega, itens e os meios de transporte aceitos, de carro a helicóptero." },
+        { src: "img/garagemthon/mapa.jpg", legenda: "Mapa das rodovias com alteração de fluxo no Rio Grande do Sul." }
+      ],
+      links: [
+        { rotulo: "Ver online", url: "https://garagemthon.vercel.app" },
+        { rotulo: "Código no GitHub", url: "https://github.com/Guilherme-Denarde/garagemthon" }
       ]
     },
     {
@@ -223,6 +255,50 @@ window.PORTFOLIO = {
       links: []
     },
     {
+      id: "parkinghub",
+      titulo: "ParkingHub · Gestão de estacionamento",
+      curto: "ParkingHub",
+      ano: "2023",
+      tipo: "Engenharia de Software",
+      areas: ["fullstack"],
+      resumo: "Sistema web para administrar um estacionamento: veículos, condutores, entradas e saídas, e regras de cobrança.",
+      detalhes: "Aplicação em Vue 3 com TypeScript que funciona no navegador, inclusive como PWA. O administrador cadastra marcas, modelos, veículos e condutores, registra as movimentações de entrada e saída e configura valor da hora, multa, horário de funcionamento, descontos e vagas por tipo de veículo.",
+      pontos: [
+        "Cadastros de marcas, modelos, veículos e condutores com edição e exclusão",
+        "Movimentações de entrada e saída por placa e CPF do condutor",
+        "Configurações de cobrança: valor da hora, multa, descontos e vagas para carro, moto e van",
+        "Dados salvos no próprio navegador com IndexedDB",
+        "Estado com Vuex e rotas com Vue Router"
+      ],
+      stack: ["Vue 3", "TypeScript", "Vuex", "Vue Router", "IndexedDB", "PWA"],
+      links: [
+        { rotulo: "Ver online", url: "https://guilherme-denarde.github.io/ParkingHub/" },
+        { rotulo: "Código no GitHub", url: "https://github.com/Guilherme-Denarde/ParkingHub" }
+      ],
+      galeria: [
+        { src: "img/parkinghub/modelos.jpg", legenda: "Cadastro de modelos por marca, com edição e exclusão." },
+        { src: "img/parkinghub/condutores.jpg", legenda: "Cadastro de condutores (dados de exemplo)." }
+      ]
+    },
+    {
+      id: "facu",
+      titulo: "Trabalhos da faculdade · Java e Angular",
+      curto: "Java + Angular",
+      ano: "2023",
+      tipo: "Engenharia de Software",
+      areas: ["fullstack"],
+      resumo: "Aplicações fullstack com API em Spring Boot e front-end em Angular, da modelagem à autenticação com JWT.",
+      detalhes: "Coleção dos trabalhos práticos da graduação, um por branch do repositório: CRUDs completos com API REST em Spring Boot e telas em Angular, autenticação com Spring Security e JWT e testes de front-end.",
+      pontos: [
+        "API REST em camadas (controller, service, repository, DTO) com Spring Boot e JPA",
+        "Login com Spring Security e token JWT, com filtro de autenticação e rotas protegidas",
+        "Front-end em Angular com rotas, formulários e modais de cadastro e edição",
+        "Testes de front-end com Jasmine e Karma"
+      ],
+      stack: ["Java", "Spring Boot", "Spring Security", "JWT", "Angular", "TypeScript", "Jasmine"],
+      links: [{ rotulo: "Código no GitHub", url: "https://github.com/Guilherme-Denarde/Trabalhos_Facu" }]
+    },
+    {
       id: "clyde",
       titulo: "Clyde · ETL com IA local",
       curto: "Clyde",
@@ -233,7 +309,10 @@ window.PORTFOLIO = {
       detalhes: "Pipeline de extração e transformação de dados com etapas de limpeza, tradução, conversão de moedas e análise por LLM rodando localmente.",
       pontos: ["Extração, limpeza, tradução e conversão de moedas", "Análise por LLM local", "Testes unitários"],
       stack: ["Python", "Ollama"],
-      links: [{ rotulo: "Código no GitHub", url: "https://github.com/Guilherme-Denarde/Clyde-ETL" }]
+      links: [{ rotulo: "Código no GitHub", url: "https://github.com/Guilherme-Denarde/Clyde-ETL" }],
+      galeria: [
+        { src: "img/clyde/menu.jpg", legenda: "Menu interativo do Clyde: extrair, transformar, carregar, limpar e analisar com IA." }
+      ]
     },
     {
       id: "homelab",
