@@ -119,7 +119,9 @@ window.PORTFOLIO = {
         "Engenharia reversa: Fragmented Memory"
       ],
       stack: ["Criptografia", "Forense", "Wireshark", "Ghidra", "Engenharia reversa"],
-      links: []
+      links: [
+        { rotulo: "Ranking oficial", url: "https://oea-cyberchallenge-paraguay.hackrocks.com/ctf/oea-cyberchallenge-py-25/clans" }
+      ]
     },
     {
       id: "itaipu",
