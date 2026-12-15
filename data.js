@@ -13,7 +13,8 @@
 //    detalhes  parágrafo maior, aparece ao abrir o projeto
 //    pontos    lista de destaques técnicos
 //    stack     lista de tecnologias
-//    links     lista de { rotulo, url }  (vazio = código privado)
+//    links     lista de { rotulo, url }
+//    privado   opcional: true mostra "Código privado" quando não há links
 //    imagem    opcional: capa com print do projeto ("img/arquivo.jpg", 16:9)
 //    video     opcional: capa animada ("img/arquivo.webm"), usa `imagem` como pôster
 //    galeria   opcional: lista de { src, legenda } (imagens .jpg/.png ou vídeos .webm)
@@ -60,6 +61,7 @@ window.PORTFOLIO = {
         "Visualizador em Python com score de movimento e mapa de calor de amplitude por subportadora"
       ],
       stack: ["C", "ESP-IDF", "ESP32", "Python", "NumPy", "PyQtGraph", "Wi-Fi CSI"],
+      privado: true,
       links: [],
       galeria: [
         { src: "img/ghostwave/replay.webm", legenda: "Visualizador do GhostWave reproduzindo uma gravação real a 2×: o cômodo parado e, depois, uma pessoa andando. O score sobe acima do limiar e o mapa de amplitude se agita." },
@@ -77,6 +79,10 @@ window.PORTFOLIO = {
       premio: "3º lugar",
       areas: ["seguranca", "ctf", "ia"],
       destaque: true,
+      imagem: "img/vuno/capa.jpg",
+      galeria: [
+        { src: "img/vuno/podio.jpg", legenda: "Equipe VunO com a placa de 3º lugar no 3º Hackathon do Programa Hackers do Bem, SBSeg 2025, Foz do Iguaçu." }
+      ],
       resumo: "Transforma uma lista bruta de vulnerabilidades em um plano diário de correção, priorizado por risco real. 3º lugar no hackathon do SBSeg 2025.",
       detalhes: "Times de segurança recebem milhares de CVEs e não conseguem corrigir tudo. O VunO passa os dados por um pipeline em quatro etapas e entrega, todo dia, as tarefas que mais reduzem risco, com uma análise escrita por um LLM que roda na própria máquina. Conquistou o 3º lugar no 3º Hackathon do Programa Hackers do Bem, realizado no XXV Simpósio Brasileiro de Cibersegurança (SBSeg 2025), em Foz do Iguaçu, com uma equipe de cinco pessoas.",
       pontos: [
@@ -101,8 +107,8 @@ window.PORTFOLIO = {
       premio: "1º lugar",
       areas: ["ctf", "seguranca"],
       destaque: true,
-      resumo: "Campeão do desafio de cibersegurança da OEA no Paraguai: 240 pontos e todos os desafios resolvidos.",
-      detalhes: "Exercício de cibersegurança promovido pela Organização dos Estados Americanos (OEA/CICTE) com o CERT-PY, o Ministério de Tecnologias da Informação e Comunicação do Paraguai e a hackrocks. Competi com o handle W4nd3r e terminei em 1º lugar, resolvendo os cinco desafios.",
+      resumo: "Campeão do desafio de cibersegurança da OEA no Paraguai.",
+      detalhes: "Exercício de cibersegurança promovido pela Organização dos Estados Americanos (OEA/CICTE) com o CERT-PY, o Ministério de Tecnologias da Informação e Comunicação do Paraguai e a hackrocks. Competi com o handle W4nd3r e terminei em 1º lugar.",
       pontos: [
         "Criptografia: The Echo of the Bootsector",
         "Forense digital: Ghost Pixels",
@@ -122,6 +128,10 @@ window.PORTFOLIO = {
       premio: "1º lugar",
       areas: ["ctf", "seguranca"],
       destaque: true,
+      imagem: "img/itaipu/capa.jpg",
+      galeria: [
+        { src: "img/itaipu/premiacao.jpg", legenda: "Premiação do CTF na Itaipu Binacional, em setembro de 2025." }
+      ],
       resumo: "Campeão do CTF da Semana de Segurança da Informação, promovido pela Itaipu Binacional e pelo Itaipu Parquetec.",
       detalhes: "Competição de 28 horas realizada de 10 a 12 de setembro de 2025, em Foz do Iguaçu, cobrindo de esteganografia a exploração de memória. Terminei em 1º lugar.",
       pontos: ["Esteganografia, engenharia social e Wi-Fi hacking", "Forense digital, criptografia e web hacking", "OSINT, tecnologia operacional (OT) e engenharia reversa", "LLM prompt hacking e buffer overflow"],
@@ -135,13 +145,14 @@ window.PORTFOLIO = {
       ano: "2025–2026",
       tipo: "TCC · nota 9,5",
       areas: ["ia", "hardware"],
-      resumo: "Estimativa do peso de bovinos no campo, sem levar o animal até a balança. Em desenvolvimento comercial.",
-      detalhes: "Pesar gado exige levar o animal até a balança, o que estressa o rebanho e custa tempo. O Vaquímetro estima o peso no próprio campo, combinando hardware embarcado e IA. Começou como TCC de Engenharia de Software (nota 9,5) e hoje está em desenvolvimento como produto, por isso os detalhes técnicos não são públicos.",
+      resumo: "Estimativa do peso de bovinos no campo, sem levar o animal até a balança. TCC aprovado com nota 9,5.",
+      detalhes: "Pesar gado exige levar o animal até a balança, o que estressa o rebanho e custa tempo. O Vaquímetro estima o peso no próprio campo, combinando hardware embarcado e IA. Foi meu Trabalho de Conclusão de Curso em Engenharia de Software, aprovado com nota 9,5.",
       pontos: [
         "Validado em campo de ponta a ponta, do hardware ao software",
-        "Detalhes técnicos e demonstração disponíveis em entrevista"
+        "Trabalho de Conclusão de Curso em Engenharia de Software, nota 9,5"
       ],
       stack: ["Python", "Visão computacional", "Machine learning", "Hardware embarcado"],
+      privado: true,
       links: []
     },
     {
@@ -178,6 +189,7 @@ window.PORTFOLIO = {
       ],
       stack: ["Python", "Serverless", "Next.js", "TypeScript"],
       links: [
+        { rotulo: "Ver online", url: "https://coffee-orders-next.vercel.app/login" },
         { rotulo: "Front-end", url: "https://github.com/Guilherme-Denarde/coffee-orders-next" },
         { rotulo: "API", url: "https://github.com/Guilherme-Denarde/coffee-orders-v1" }
       ]
@@ -193,6 +205,7 @@ window.PORTFOLIO = {
       detalhes: "Desenvolvido durante o estágio na CTRL 3D, em Foz do Iguaçu, para divulgar e organizar uma competição de robôs sumô.",
       pontos: ["Desenvolvido em Next.js", "Integrado aos sistemas da empresa"],
       stack: ["Next.js", "React"],
+      privado: true,
       links: []
     },
     {
@@ -206,6 +219,7 @@ window.PORTFOLIO = {
       detalhes: "Plataforma web criada na CTRL 3D para as aulas de robótica: as crianças montam programas encaixando blocos, sem precisar digitar código.",
       pontos: ["Desenvolvida em Next.js", "Pensada para as aulas de robótica"],
       stack: ["Next.js", "React"],
+      privado: true,
       links: []
     },
     {
