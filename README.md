@@ -15,6 +15,17 @@ Site estático (HTML + CSS + JS, sem build). Tudo o que aparece vem de `data.js`
 Ficam em `categorias` no `data.js` (id, nome, cor). Viram os filtros e as paradas do mapa do topo; clicar numa parada filtra os projetos.
 Um projeto entra numa categoria pelo id dela em `areas`.
 
+## Idiomas
+Português (`data.js`), espanhol (`data.es.js`) e inglês (`data.en.js`). Ao criar um projeto, adicione a tradução em `projetos` nos dois arquivos com o mesmo id; o que faltar aparece em português.
+
+A escolha segue esta ordem:
+1. `?lang=pt`, `?lang=es` ou `?lang=en` no endereço (é o que o seletor do topo usa); fica salvo no navegador.
+2. A última escolha salva.
+3. O país do IP do visitante: país de língua espanhola abre em espanhol, de língua portuguesa em português.
+4. Outros países, ou se a consulta falhar ou passar de 1,5 s: o idioma do navegador, se for um dos três; senão, inglês.
+
+A consulta do país usa o serviço externo `api.country.is`, que recebe o IP do visitante. O site guarda só o país, até a aba ser fechada.
+
 ## Tema
 Claro ou escuro automaticamente, conforme a preferência do aparelho. Não há botão.
 
